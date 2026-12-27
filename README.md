@@ -121,6 +121,17 @@ getBirthMonth('٢٩٩١٢١٥٠١٠١٢٣٤'); // 12
 getBirthMonth('invalid'); // null
 ```
 
+### `getBirthQuarter(id: string): number | null`
+
+Returns the quarter of the birth year (1-4), or `null` for an invalid ID.
+
+```ts
+import { getBirthQuarter } from '@mohmad-dev/egypt-id-js';
+
+getBirthQuarter('29901150101234'); // 1
+getBirthQuarter('invalid'); // null
+```
+
 ### `getBirthDay(id: string): number | null`
 
 Returns the day of the month of birth, from 1 to 31, or `null` for an invalid ID.
