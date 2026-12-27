@@ -294,7 +294,7 @@ export function getBirthYear(nationalId: string): number | null {
   return birthDate ? Number.parseInt(birthDate.slice(0, 4), 10) : null;
 }
 
-export function getAge(
+/** Return the birth quarter (1-4), or `null` for invalid IDs. */ export function getBirthQuarter(nationalId: string): number | null {   const birthDate = tryParseEgyptId(nationalId)?.birthDate;   if (!birthDate) return null;   const month = Number.parseInt(birthDate.slice(5, 7), 10);   return Math.floor((month - 1) / 3) + 1; }  export function getAge(
   nationalId: string,
   referenceDate: Date = new Date(),
 ): number | null {
